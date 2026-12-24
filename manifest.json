@@ -1,7 +1,11 @@
 {
     "version": 1,
     "files": {
-        "logo.png": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/main/logo.png",
-        "icon.ico": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/main/icon.ico"
+        "logo.png": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/logo.png",
+        "icon.ico": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/icon.ico"
+    },
+    "mods_version": 1,
+    "mods": {
+        "LynaVisual-1.0.0.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/LynaVisual-1.0.0.jar"
     }
 }
