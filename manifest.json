@@ -4,9 +4,9 @@
         "logo.png": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/logo.png",
         "icon.ico": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/icon.ico"
     },
-    "mods_version": 3,
+    "mods_version": 4,
     "mods": {
-        "LynaVisual-1.0.0.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/LynaVisual-1.0.0.jar",
+        "LynaVisual-1.0.0.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/LynaVisual-1.0.0.jar?v=4",
         "fabric-api-0.141.7+1.21.11.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/fabric-api-0.141.7+1.21.11.jar",
         "ImmediatelyFast-Fabric-1.14.4+1.21.11.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
         "entityculling-fabric-1.12.3-mc1.21.11.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/entityculling-fabric-1.12.3-mc1.21.11.jar",
