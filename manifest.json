@@ -14,5 +14,7 @@
         "lithium-fabric-0.21.4+mc1.21.11.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/lithium-fabric-0.21.4+mc1.21.11.jar",
         "sodium-fabric-0.8.15+mc1.21.11.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/sodium-fabric-0.8.15+mc1.21.11.jar",
         "voicechat-fabric-1.21.11-2.6.28.jar": "https://raw.githubusercontent.com/zxmsc13-debug/LynaVisual/refs/heads/main/voicechat-fabric-1.21.11-2.6.28.jar"
-    }
+    },
+    "launcher_version": 1,
+    "launcher_url": "https://github.com/zxmsc13-debug/LynaVisual/releases/download/v1/LynaLauncher.exe"
 }
